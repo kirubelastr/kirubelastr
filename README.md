@@ -9,7 +9,7 @@
 
 #### Some of my work
 
-[eKiray](https://ekiray.et) · [Afro Casting](https://afrocasting.et) · [Shega Products](https://shegaproducts.com) · [Bemas Residence](https://bemasresidence.com)
+[eKiray](https://ekiray.et) · [Afro Casting](https://afrocasting.et) · [Shega Products](https://shegaproducts.com) · [Bemas Residence](https://bemasresidence.com) · [Abay Games](https://t.me/Abay_Game_bot)
 
 #### Tech stack
 
